@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Modular Exponentiation](./GeeksForGeeks/Medium/Modular%20Exponentiation) - *Medium*
 - [All Prime Factors in Any Order](./GeeksForGeeks/Medium/All%20Prime%20Factors%20in%20Any%20Order) - *Medium*
 - [Common in 3 Sorted](./GeeksForGeeks/Easy/Common%20in%203%20Sorted) - *Easy*
 - [First Occurrence in Sorted](./GeeksForGeeks/Easy/First%20Occurrence%20in%20Sorted) - *Easy*
